@@ -1,0 +1,278 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       font-family: "Montserrat Alternates", sans-serif;
+   }
+    .container {
+       max-width: 1200px;
+       margin: 0 auto;
+       padding: 0 20px;
+   }
+   .breadcrumb {
+       position: relative;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background: linear-gradient(to right, rgba(1, 1, 1, 0.9), rgba(120, 190, 6, 0.933));
+       text-align: center;
+       color: #fff;
+       height: 90vh;
+   }
+   .side-design {
+       position: absolute;
+       top: 0;
+       width: 550px;
+       height: 100%;
+       background-size: contain;
+       background-repeat: no-repeat;
+       pointer-events: none;
+   }
+   .left-img {
+       left: 0;
+       background-image: url('/imgs/element.png');
+       background-position: left center;
+   }
+   .right-img {
+       right: 0;
+       background-image: url('/imgs/line-element.png');
+       background-position: right center;
+   }
+   .breadcrumb .container {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       width: 100%;
+   }
+   .breadcrumb-text {
+       text-align: center;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+   }
+   .breadcrumb-text h1 {
+       font-size: 55px;
+       font-weight: 800;
+       margin-top: 0;
+       margin-bottom: 15px;
+       letter-spacing: 1px;
+   }
+   .breadcrumb-nav {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 10px;
+       font-size: 18px;
+       font-weight: 500;
+   }
+   .breadcrumb-nav a {
+       color: #fff;
+       text-decoration: none;
+       transition: 0.3s;
+   }
+   .breadcrumb-nav i {
+       font-size: 12px;
+   }
+   .breadcrumb-nav span {
+       color: #fff;
+   }
+   .services-section {
+       padding-bottom: 80px;
+       height: auto;
+   }
+   .services-container {
+       margin-top: 100px;
+       text-align: center;
+   }
+   .sub-title {
+       color: #28a745;
+       text-transform: uppercase;
+       font-size: 14px;
+       font-weight: 600;
+       letter-spacing: 2px;
+       display: block;
+       margin-bottom: 15px;
+   }
+   .main-title {
+       color: #232a34;
+       font-size: 48px;
+       font-weight: 700;
+       line-height: 1.2;
+       max-width: 1000px;
+       margin: 0 auto;
+   }
+   .cards-container {
+       display: grid;
+       grid-template-columns: repeat(4, 1fr);
+       gap: 25px;
+       padding: 50px 20px;
+       max-width: 1250px;
+       margin: 0 auto;
+   }
+   .card {
+       background: #ffffff;
+       padding: 45px 35px;
+       border-radius: 12px;
+       position: relative;
+       overflow: hidden;
+       transition: all 0.5s ease;
+       box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+       z-index: 1;
+   }
+   .card::before {
+       content: "";
+       position: absolute;
+       top: -100%;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       background-color: #28a745;
+       transition: all 0.5s ease;
+       z-index: -1;
+   }
+   .card:hover::before {
+       top: 0;
+   }
+   .icon-wrapper {
+       position: relative;
+       width: 75px;
+       height: 75px;
+       margin-bottom: 25px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+   .bg-blob {
+       position: absolute;
+       width: 100%;
+       height: 100%;
+       opacity: 0.1;
+       transition: all 0.4s ease;
+   }
+   .card:hover .bg-blob {
+       filter: brightness(0) invert(1) !important;
+       opacity: 1;
+   }
+   .service-page-icon {
+       position: relative;
+       width: 40px;
+       z-index: 2;
+   }
+   .card h3 {
+       font-size: 20px;
+       margin-bottom: 12px;
+       color: #232a34;
+       transition: color 0.4s ease;
+   }
+   .card p {
+       font-size: 15px;
+       color: #6b707f;
+       line-height: 1.6;
+       transition: color 0.4s ease;
+   }
+   .read-more-wrapper {
+       height: 30px;
+       margin-top: 15px;
+       overflow: hidden;
+   }
+   .read-more {
+       text-decoration: none;
+       font-weight: 600;
+       color: #28a745;
+       font-size: 14px;
+       display: inline-block;
+       opacity: 0;
+       transform: translateY(20px);
+       transition: all 0.4s ease;
+   }
+   .card:hover h3,
+   .card:hover p {
+       color: #ffffff;
+   }
+   .card:hover .read-more {
+       opacity: 1;
+       transform: translateY(0);
+       color: #ffffff;
+   }
+   .blue-blob {
+       filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(190deg);
+   }
+   .cards-containers {
+       display: grid;
+       grid-template-columns: repeat(4, 1fr);
+       gap: 25px;
+       padding: 0px 20px;
+       max-width: 1250px;
+       margin: 0 auto;
+       margin-bottom: 100px;
+   }
+   .contact-info-bar {
+       position: relative;
+       z-index: 10;
+       background-color: #232434;
+       margin-top: -50px;
+       padding: 60px 0;
+   }
+   .info-grid {
+       display: grid;
+       grid-template-columns: repeat(3, 1fr);
+       align-items: center;
+       max-width: 1200px;
+       margin: 0 auto;
+       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+   }
+   .info-item {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       gap: 20px;
+   }
+   .watch-icon-box {
+       position: relative;
+       width: 80px;
+       height: 80px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+   .rotating-dotted-border {
+       fill: transparent;
+       stroke: #28a745;
+       stroke-width: 2;
+       stroke-dasharray: 5, 5;
+       animation: slowWatchRotate 12s linear infinite;
+       transform-origin: center;
+   }
+   @keyframes slowWatchRotate {
+       from {
+           transform: rotate(0deg);
+       }
+       to {
+           transform: rotate(360deg);
+       }
+   }
+   .icon-inner {
+       position: absolute;
+       font-size: 24px;
+       color: #28a745;
+       z-index: 5;
+   }
+   .info-text span {
+       display: block;
+       color: #ffffff;
+       font-size: 16px;
+       margin-bottom: 5px;
+   }
+   .info-text p {
+       color: #ffffff;
+       font-size: 22px;
+       font-weight: 700;
+       margin: 0;
+   }
+   .border-sides {
+       border-left: 1px solid #4F505D;
+       border-right: 1px solid #4F505D;
+       padding-left: 40px;
+       padding-right: 40px;
+       height: 130px;
+   } 

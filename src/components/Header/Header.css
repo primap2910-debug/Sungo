@@ -1,0 +1,86 @@
+.navbar {
+  background: #f4f4f4;
+  padding: 20px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo img {
+  width: 150px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: var(--primary, #2e7d32);
+}
+.has-dropdown {
+  position: relative; 
+}
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  list-style: none;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 100;
+  border-top: 3px solid var(--primary, #2e7d32);
+}
+.dropdown li {
+  padding: 0;
+}
+.dropdown li a {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+}
+.dropdown li a:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+.has-dropdown:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(5px);
+}
+.btn a {
+  background: #2e7d32;
+  color: #fff;
+  padding: 18px 25px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 1s;
+}
+.btn a:hover {
+  background: #000000;
+  color: white;
+}
